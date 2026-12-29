@@ -1,0 +1,6 @@
+in\strikes\springPracticalDemo\config\SecurityConfig.class
+in\strikes\springPracticalDemo\SpringPracticalDemoApplication.class
+in\strikes\springPracticalDemo\service\CustomUserDetailsService.class
+in\strikes\springPracticalDemo\entity\Role.class
+in\strikes\springPracticalDemo\repository\UserRepository.class
+in\strikes\springPracticalDemo\entity\User.class
